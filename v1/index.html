@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!--
+  Politique de sécurité (générée par build.py) :
+  - scripts et styles uniquement depuis ce serveur, avec empreinte d'intégrité ;
+  - aucun code « inline », aucune ressource externe ;
+  - connexions réseau limitées à l'instance Grist (pièces jointes).
+  frame-ancestors est posé par le serveur web (voir deploiement/).
+-->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src https://grist.numerique.gouv.fr; font-src 'none'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestion de projet</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css" integrity="sha384-ZZHQT5C2dA5kGN5Fa5MgxCtJuPjENmYHEhlkzCw33I2xfuc5anFbwrLS7fB3uP9W">
+<script src="vendor/grist-plugin-api.js" integrity="sha384-fgEPaD+A9IwbFAYeQHvIIkQAer7UA4QxO2O/fskBo48l9HmLLVhQQcIkEEQ/QiFm"></script>
+<script src="app.js" integrity="sha384-N5hXgjz2pscYFa0R7JSU0v5VOpcrLdULojLE+MyVhCFJL1B1zV6OXSORgoG944FJ" defer></script>
+</head>
+<body>
+<div id="app" aria-live="polite"></div>
+<noscript>JavaScript doit être activé pour utiliser ce widget.</noscript>
+</body>
+</html>
